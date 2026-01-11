@@ -1,0 +1,104 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Damian\\Desktop\\Damian\\II_MAG\\MAM\\MAM\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{40090E4F-BF7E-8986-DB02-9C9A258F9154}|Assembly-CSharp.csproj|C:\\Users\\Damian\\Desktop\\Damian\\II_MAG\\MAM\\MAM\\assets\\scripts\\objectspawner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40090E4F-BF7E-8986-DB02-9C9A258F9154}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\objectspawner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40090E4F-BF7E-8986-DB02-9C9A258F9154}|Assembly-CSharp.csproj|c:\\users\\damian\\desktop\\damian\\ii_mag\\mam\\mam\\assets\\scripts\\gamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40090E4F-BF7E-8986-DB02-9C9A258F9154}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\gamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40090E4F-BF7E-8986-DB02-9C9A258F9154}|Assembly-CSharp.csproj|c:\\users\\damian\\desktop\\damian\\ii_mag\\mam\\mam\\assets\\scripts\\playercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40090E4F-BF7E-8986-DB02-9C9A258F9154}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\playercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40090E4F-BF7E-8986-DB02-9C9A258F9154}|Assembly-CSharp.csproj|C:\\Users\\Damian\\Desktop\\Damian\\II_MAG\\MAM\\MAM\\assets\\scripts\\eaglecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40090E4F-BF7E-8986-DB02-9C9A258F9154}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\eaglecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40090E4F-BF7E-8986-DB02-9C9A258F9154}|Assembly-CSharp.csproj|C:\\Users\\Damian\\Desktop\\Damian\\II_MAG\\MAM\\MAM\\assets\\scripts\\heartui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40090E4F-BF7E-8986-DB02-9C9A258F9154}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\heartui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GameManager.cs",
+              "DocumentMoniker": "C:\\Users\\Damian\\Desktop\\Damian\\II_MAG\\MAM\\MAM\\Assets\\Scripts\\GameManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\GameManager.cs",
+              "ToolTip": "C:\\Users\\Damian\\Desktop\\Damian\\II_MAG\\MAM\\MAM\\Assets\\Scripts\\GameManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\GameManager.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABMAAAAYAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T13:17:26.249Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "HeartUI.cs",
+              "DocumentMoniker": "C:\\Users\\Damian\\Desktop\\Damian\\II_MAG\\MAM\\MAM\\Assets\\Scripts\\HeartUI.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\HeartUI.cs",
+              "ToolTip": "C:\\Users\\Damian\\Desktop\\Damian\\II_MAG\\MAM\\MAM\\Assets\\Scripts\\HeartUI.cs",
+              "RelativeToolTip": "Assets\\Scripts\\HeartUI.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAABAAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T18:32:20.514Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ObjectSpawner.cs",
+              "DocumentMoniker": "C:\\Users\\Damian\\Desktop\\Damian\\II_MAG\\MAM\\MAM\\Assets\\Scripts\\ObjectSpawner.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\ObjectSpawner.cs",
+              "ToolTip": "C:\\Users\\Damian\\Desktop\\Damian\\II_MAG\\MAM\\MAM\\Assets\\Scripts\\ObjectSpawner.cs",
+              "RelativeToolTip": "Assets\\Scripts\\ObjectSpawner.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAC8AAAAZAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T21:46:14.339Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EagleController.cs",
+              "DocumentMoniker": "C:\\Users\\Damian\\Desktop\\Damian\\II_MAG\\MAM\\MAM\\Assets\\Scripts\\EagleController.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\EagleController.cs",
+              "ToolTip": "C:\\Users\\Damian\\Desktop\\Damian\\II_MAG\\MAM\\MAM\\Assets\\Scripts\\EagleController.cs",
+              "RelativeToolTip": "Assets\\Scripts\\EagleController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAAfAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T21:40:41.882Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PlayerController.cs",
+              "DocumentMoniker": "C:\\Users\\Damian\\Desktop\\Damian\\II_MAG\\MAM\\MAM\\Assets\\Scripts\\PlayerController.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PlayerController.cs",
+              "ToolTip": "C:\\Users\\Damian\\Desktop\\Damian\\II_MAG\\MAM\\MAM\\Assets\\Scripts\\PlayerController.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PlayerController.cs",
+              "ViewState": "AQIAAC8AAAAAAAAAAAAowHwAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T19:52:40.608Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
