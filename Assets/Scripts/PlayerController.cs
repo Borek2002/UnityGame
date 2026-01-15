@@ -24,9 +24,37 @@ public class PlayerController : MonoBehaviour
     private Vector3 startPosition;
     private int startLives;
 
+    private float fireRate = 0.5f;
+    private float nextShootTime = 0f;
+    [SerializeField] private float gravityMultiplier = 2f;
+
+    private Vector3 originalGravity;
+    private bool isHolding = false;
+
+    private void FixedUpdate()
+    {
+        if (isHolding)
+        {
+            Vector2 extraGravity =
+                Physics2D.gravity * (gravityMultiplier - 1f);
+
+            rb.AddForce(extraGravity, ForceMode2D.Force);
+        }
+    }
+
+    public void OnPointerDown()
+    {
+        isHolding = true;
+    }
+
+    public void OnPointerUp()
+    {
+        isHolding = false;
+    }
 
     void Start()
     {
+        originalGravity = Physics.gravity;
         rb = GetComponent<Rigidbody2D>();
         animator = GetComponent<Animator>();
         heartUI.UpdateHearts(lives);
@@ -42,6 +70,15 @@ public class PlayerController : MonoBehaviour
             isGrounded = false;
             animator.SetBool("isGrounded", isGrounded);
             audioSource.PlayOneShot(jumpSound);
+        }
+    }
+
+    public void Shoot()
+    {
+        if (Time.time >= nextShootTime)
+        {
+            Debug.Log("shoot");
+            nextShootTime = Time.time + fireRate;
         }
     }
 
